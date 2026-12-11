@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.12)
+project(graphpath_cpp LANGUAGES CXX)
+enable_testing()
+add_executable(graph_test cpp/tests/graph_test.cpp)
+target_include_directories(graph_test PRIVATE cpp/include)
+set_target_properties(graph_test PROPERTIES CXX_STANDARD 11 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO)
+add_test(NAME graph_test COMMAND graph_test)

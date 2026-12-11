@@ -1,0 +1,3 @@
+# C++11 weighted graph companion
+
+Provides a portable Dijkstra shortest-path core for string node IDs, directed or undirected graphs, finite nonnegative edge weights, deterministic priority ordering and path reconstruction. Invalid edge inputs are rejected without mutating the graph. Python remains authoritative for arbitrary hashable node types and iterative reachability. C++ uses bounded-by-policy 128-byte IDs but the graph itself is dynamically allocated; it is a host-tested algorithm companion, not an AVR fixed-memory implementation. It does not provide geospatial routing, persistence or concurrent mutation. Build with CMake and CTest. Floating-point overflow during path accumulation rejects the query. No hardware integration is relevant or claimed.
